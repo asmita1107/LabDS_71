@@ -39,3 +39,16 @@ int main()
 	return 0;
   
 }
+
+//OUTPUT
+//Successfully compiled and run
+// Enter the size of an Array: 5
+// Enter an Array: 2 5 11 20 21
+// Enter the element that have to serach: 11
+// Element found at location 3
+
+//Unsuccessfully compiled and run
+// Enter the size of an Array: 7
+// Enter an Array: 12 24 36 48 50 62 74
+// Enter the element that have to serach: 80
+// Element Not Found
